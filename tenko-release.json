@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.jobs",
+  "tag": "v0.4.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8592,
+      "sha256": "fd25b20bb4c08ea19d5cd784316b12cba7dc50f9ae3f973def32291b72094c01"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 223,
+      "sha256": "80b9045c40d7a63a3fb6fbdd2f68c8ba26cf9abf523386d2684594dfb46d95e9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2226,
+      "sha256": "9593439a4d6307bbe54e6b06dbd69d7534f0be13585ef9b967328ca38ede332d"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2999,
+      "sha256": "9990b871618bde608ecdf4660147d10751d4e3986970ac20f1786f71c2186dbf"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 6609,
+      "sha256": "fde6b85c5077a9c75c5e5ea07a71e4c5ef85f6d6b06485b606ef3675051ac2a6"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "a1f437fe69629676ab950cfedd58686e7c5677afceb8630990906d5bd8ef1354.json",
+      "bytes": 24599,
+      "sha256": "a1f437fe69629676ab950cfedd58686e7c5677afceb8630990906d5bd8ef1354"
+    },
+    {
+      "path": "tenko.panel.jobs-0.4.2.tar.gz",
+      "bytes": 68782,
+      "sha256": "60089d75c3287108d047e873af2eafd5dbc5f57f9848dfd332b043a0f0de5bbf"
+    }
+  ]
+}

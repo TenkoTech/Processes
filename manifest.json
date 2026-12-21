@@ -1,0 +1,123 @@
+{
+  "id": "tenko.panel.jobs",
+  "name": "Process list layouts",
+  "version": "0.4.2",
+  "description": "Arrange the Processes list. Choose the details on each work row and group work by status, plugin or kind, with requests for review kept at the top. Tenko runs every action.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "jobs"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Process list layouts",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "review",
+          "options": [
+            {
+              "value": "review",
+              "label": "Review and recent work"
+            },
+            {
+              "value": "troubleshooting",
+              "label": "Review and failures"
+            },
+            {
+              "value": "origin",
+              "label": "Review and source plugin"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "recent",
+              "label": "Recent work"
+            },
+            {
+              "value": "oldest",
+              "label": "Oldest work"
+            },
+            {
+              "value": "source",
+              "label": "By plugin"
+            },
+            {
+              "value": "active",
+              "label": "Running"
+            },
+            {
+              "value": "failed",
+              "label": "Failed"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "processes",
+      "description": "Inspect running work, progress, cancellation controls and completed process receipts.",
+      "keywords": [
+        "processes",
+        "background jobs",
+        "running jobs",
+        "process status",
+        "job progress",
+        "cancel job",
+        "process receipt"
+      ],
+      "domains": [
+        "history",
+        "navigation",
+        "owners"
+      ]
+    }
+  }
+}
