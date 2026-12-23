@@ -1,9 +1,19 @@
 {
   "id": "tenko.panel.jobs",
   "name": "Process list layouts",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Processes list. Choose the details on each work row and group work by status, plugin or kind, with requests for review kept at the top. Tenko runs every action.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
